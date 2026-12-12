@@ -1,0 +1,1 @@
+document.querySelector('.flame')?.addEventListener('click',()=>{document.querySelector('.wish-reveal')?.removeAttribute('hidden');window.confettiBurst?.();window.showToast('Your birthday wish is on its way ✨')});

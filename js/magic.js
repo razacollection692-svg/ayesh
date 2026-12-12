@@ -1,0 +1,1 @@
+document.querySelectorAll('.magic-object').forEach(o=>o.addEventListener('click',()=>{document.querySelectorAll('.magic-object').forEach(x=>x.classList.remove('active'));o.classList.add('active');document.querySelector('.magic-message').textContent=o.dataset.message;}));

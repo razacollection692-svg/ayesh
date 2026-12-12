@@ -1,0 +1,1 @@
+document.querySelectorAll('.page-nav a').forEach(a=>a.addEventListener('click',()=>{try{sessionStorage.setItem('mystery-nav','1')}catch(e){}}));

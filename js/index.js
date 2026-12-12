@@ -1,0 +1,1 @@
+// Entrance animation and music start are handled by the shared action.

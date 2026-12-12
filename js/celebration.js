@@ -1,0 +1,1 @@
+document.querySelectorAll('.mini-gift').forEach(g=>g.addEventListener('click',()=>{g.classList.toggle('opened');const b=g.querySelector('b');b.textContent=g.classList.contains('opened')?g.dataset.message:'Tap to open';}));

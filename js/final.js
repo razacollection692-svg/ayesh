@@ -1,0 +1,1 @@
+document.querySelector('.main-action')?.addEventListener('click',()=>{try{sessionStorage.removeItem('music-paused');sessionStorage.removeItem('music-wanted')}catch(e){}location.href='index.html'});

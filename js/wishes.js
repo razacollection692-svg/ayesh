@@ -1,0 +1,1 @@
+document.querySelectorAll('.wish-card').forEach((c,i)=>{c.style.animationDelay=(i*.12)+'s'});

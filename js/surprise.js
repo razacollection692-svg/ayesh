@@ -1,0 +1,1 @@
+document.querySelector('.reveal-more')?.addEventListener('click',()=>document.querySelector('.extra-wish')?.removeAttribute('hidden'));

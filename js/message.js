@@ -1,0 +1,1 @@
+document.querySelector('.main-action')?.addEventListener('dblclick',()=>document.body.classList.toggle('open-letter'));
